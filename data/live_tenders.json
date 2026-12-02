@@ -1,6 +1,6 @@
 {
   "data_source": "LIVE_FETCHED_DATA",
-  "generated_at": "2026-12-01T01:22:13.307166+00:00",
+  "generated_at": "2026-12-02T01:37:38.442104+00:00",
   "record_count": 0,
   "tenders": [],
   "source_summary": [
@@ -21,7 +21,7 @@
       "documents_found": 0,
       "verified_tenders": 0,
       "errors": [
-        "RuntimeError: eprocure.gov.in connection error (page 1, category Charging point operations): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "RuntimeError: eprocure.gov.in connection error (page 1, category Charging point operations): HTTPSConnectionPool(host='eprocure.gov.in', port=443): Max retries exceeded with url: /cppp/latestactivetendersnew/cpppdata (Caused by ConnectTimeoutError(<HTTPSConnection(host='eprocure.gov.in', port=443) at 0x7408e3ca6290>, 'Connection to eprocure.gov.in timed out. (connect timeout=30)'))"
       ]
     },
     {
@@ -33,7 +33,7 @@
       "documents_found": 0,
       "verified_tenders": 0,
       "errors": [
-        "RuntimeError: eprocure.gov.in connection error (page 1, category Solar): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "RuntimeError: eprocure.gov.in connection error (page 1, category Solar): HTTPSConnectionPool(host='eprocure.gov.in', port=443): Max retries exceeded with url: /cppp/latestactivetendersnew/cpppdata (Caused by ConnectTimeoutError(<HTTPSConnection(host='eprocure.gov.in', port=443) at 0x7408e3ca9d90>, 'Connection to eprocure.gov.in timed out. (connect timeout=30)'))"
       ]
     },
     {
@@ -61,7 +61,7 @@
       "documents_found": 0,
       "verified_tenders": 0,
       "errors": [
-        "RuntimeError: eprocure.gov.in connection error (page 1, category Bus operations (gross cost only)): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "RuntimeError: eprocure.gov.in connection error (page 1, category Bus operations (gross cost only)): HTTPSConnectionPool(host='eprocure.gov.in', port=443): Max retries exceeded with url: /cppp/latestactivetendersnew/cpppdata (Caused by ConnectTimeoutError(<HTTPSConnection(host='eprocure.gov.in', port=443) at 0x7408e3cb9a10>, 'Connection to eprocure.gov.in timed out. (connect timeout=30)'))"
       ]
     },
     {
@@ -79,7 +79,7 @@
       "documents_found": 0,
       "verified_tenders": 0,
       "errors": [
-        "RuntimeError: eprocure.gov.in connection error (page 1, category Bus body building): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "RuntimeError: eprocure.gov.in connection error (page 1, category Bus body building): HTTPSConnectionPool(host='eprocure.gov.in', port=443): Max retries exceeded with url: /cppp/latestactivetendersnew/cpppdata (Caused by ConnectTimeoutError(<HTTPSConnection(host='eprocure.gov.in', port=443) at 0x7408e3ca86d0>, 'Connection to eprocure.gov.in timed out. (connect timeout=30)'))"
       ]
     }
   ]
