@@ -1,7 +1,7 @@
 {
   "status": "FAILED",
   "message": "All live tender searches failed. The dashboard must not treat this as a normal empty result.",
-  "updated_at": "2026-12-26T04:57:53.494783+00:00",
+  "updated_at": "2026-12-26T12:36:10.463966+00:00",
   "details": [
     {
       "category": "Charging point operations",
